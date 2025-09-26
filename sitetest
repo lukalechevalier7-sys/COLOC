@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Matching colocation simplifiée | Trouve tes colocs en France</title>
+  <meta name="description" content="Mise en relation communautaire et recherche active de colocation en France. Matching intelligent pour trouver ton coloc parfait." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="canonical" href="https://www.votre-site.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Matching colocation simplifiée" />
+  <meta property="og:description" content="Trouve tes colocs en France grâce à notre système de matching ludique et sécurisé." />
+  <meta property="og:image" content="https://www.votre-site.com/assets/preview.jpg" />
+  <meta property="og:url" content="https://www.votre-site.com/" />
+  <meta property="og:type" content="website" />
+
+  <!-- JSON-LD pour le Site Web -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ColocMatch",
+    "url": "https://www.votre-site.com",
+    "description": "Plateforme de mise en relation et communautaire pour la colocation simplifiée en France."
+  }
+  </script>
+
+  <style>
+    /* Reset & typographie */
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Helvetica Neue', Arial, sans-serif; color:#333; line-height:1.5; }
+    a { text-decoration:none; color:inherit; }
+    img { max-width:100%; display:block; }
+
+    /* Couleurs */
+    :root {
+      --accent: #7ec8cf; /* vert d’eau */
+      --text: #333;
+      --bg: #fff;
+    }
+
+    /* Vidéo en fond header */
+    header { position:relative; height:100vh; overflow:hidden; }
+    header video { position:absolute; top:50%; left:50%; width:auto; height:100%; transform:translate(-50%, -50%); filter:blur(6px) brightness(0.7); }
+    header .overlay { position:relative; z-index:2; text-align:center; color:#fff; padding:2rem; }
+
+    /* Navigation burger */
+    nav { position:absolute; top:1rem; right:1rem; z-index:3; }
+    .burger { width:2rem; height:2rem; cursor:pointer; display:flex; flex-direction:column; justify-content:space-around; }
+    .burger span {
+      width:100%; height:0.2rem; background:#fff; transition:transform 0.3s ease;
+    }
+    .burger.open span:nth-child(1) { transform:translateY(0.6rem) rotate(45deg); }
+    .burger.open span:nth-child(2) { opacity:0; }
+    .burger.open span:nth-child(3) { transform:translateY(-0.6rem) rotate(-45deg); }
+
+    /* Hero */
+    #hero { background:var(--bg); text-align:center; padding:4rem 1rem; }
+    #hero h1 { font-size:2.5rem; margin-bottom:1rem; color:var(--text); }
+    #hero p { font-size:1.1rem; margin-bottom:2rem; }
+    .btn-primary {
+      background:var(--accent); color:#fff; padding:1rem 2rem; border-radius:4px;
+      font-weight:600; transition:background 0.3s;
+    }
+    .btn-primary:hover { background:#68abb1; }
+
+    /* Sections en grille */
+    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:2rem; margin:4rem 1rem; }
+    .grid-3 .item { text-align:center; }
+    .grid-3 .item img { width:3rem; margin-bottom:1rem; }
+
+    /* CTA final */
+    #final-cta { background:var(--bg); text-align:center; padding:6rem 1rem; }
+    #final-cta h2 { font-size:2rem; margin-bottom:1rem; }
+
+    /* Responsive */
+    @media (max-width:600px) {
+      #hero h1 { font-size:2rem; }
+      header .overlay { padding:1rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <video autoplay muted loop src="https://www.votre-site.com/assets/bg-video.mp4"></video>
+    <div class="overlay">
+      <nav>
+        <div class="burger" id="burger">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+
+      <h1>Trouve le/les colocs parfaits !</h1>
+      <p>Une nouvelle façon simple, sécurisée et fun de trouver ton colocataire idéal.</p>
+      <a href="#inscription" class="btn-primary">Commencer</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="benefits" class="grid-3">
+      <div class="item">
+        <img src="https://www.votre-site.com/icons/swipe.svg" alt="Matching intelligent" />
+        <h3>Matching intelligent</h3>
+      </div>
+      <div class="item">
+        <img src="https://www.votre-site.com/icons/security.svg" alt="Coloc sécurisée" />
+        <h3>Coloc sécurisée</h3>
+      </div>
+      <div class="item">
+        <img src="https://www.votre-site.com/icons/community.svg" alt="Communauté vérifiée" />
+        <h3>Communauté vérifiée</h3>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="grid-3">
+      <div class="item">
+        <img src="https://www.votre-site.com/icons/swipe.svg" alt="Swipe" />
+        <h3>Swipe</h3>
+        <p>Balaye à gauche ou à droite pour découvrir des profils.</p>
+      </div>
+      <div class="item">
+        <img src="https://www.votre-site.com/icons/match.svg" alt="Match" />
+        <h3>Match</h3>
+        <p>Match instantané avec les colocataires qui te correspondent.</p>
+      </div>
+      <div class="item">
+        <img src="https://www.votre-site.com/icons/house.svg" alt="Emménage" />
+        <h3>Emménage</h3>
+        <p>Planifie ta visite et emménage en toute sérénité.</p>
+      </div>
+    </section>
+
+    <section id="final-cta">
+      <h2>Ton futur coloc n’est qu’à un swipe</h2>
+      <a href="#inscription" class="btn-primary">Je m’inscris</a>
+    </section>
+
+    <section id="inscription" style="text-align:center; padding:3rem 1rem;">
+      <form action="/subscribe" method="POST" style="max-width:400px; margin:auto;">
+        <label for="email">Ton email</label><br/><br/>
+        <input type="email" id="email" name="email" placeholder="exemple@domaine.com" required style="width:100%; padding:0.8rem; margin-bottom:1rem; border:1px solid #ccc; border-radius:4px;" />
+        <button type="submit" class="btn-primary" style="width:100%;">Rejoins la communauté</button>
+      </form>
+    </section>
+  </main>
+
+  <footer style="text-align:center; padding:2rem 1rem; background:#f9f9f9;">
+    © 2025 ColocMatch – <a href="/privacy">Politique de confidentialité</a>
+  </footer>
+
+  <script>
+    // Toggle burger menu (si besoin d’y ajouter un menu)
+    const burger = document.getElementById('burger');
+    burger.addEventListener('click', () => {
+      burger.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
